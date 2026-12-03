@@ -1,0 +1,21 @@
+{
+  "BrowserExe": "chrome.exe",
+  "VkProfileUrl": "https://vk.com",
+  "ImagePath": "C:\\Users\\deep3r\\Documents\\SOSALnoZimoy.jpg",
+  "ProfileBtnX": 145,
+  "ProfileBtnY": 161,
+  "AvatarX": 350,
+  "AvatarY": 387,
+  "UpdateBtnX": 350,
+  "UpdateBtnY": 556,
+  "SelectFileX": 624,
+  "SelectFileY": 455,
+  "SaveCropX": 669,
+  "SaveCropY": 892,
+  "Checkbox1X": 550,
+  "Checkbox1Y": 675,
+  "Checkbox2X": 550,
+  "Checkbox2Y": 703,
+  "SaveMiniX": 667,
+  "SaveMiniY": 788
+}
